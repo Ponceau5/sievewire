@@ -1,6 +1,13 @@
 # sievewire
 
+[![CI](https://github.com/Ponceau5/sievewire/actions/workflows/ci.yml/badge.svg)](https://github.com/Ponceau5/sievewire/actions/workflows/ci.yml)
+![Node >= 18](https://img.shields.io/badge/node-%3E%3D18-10b981)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-0-3b82f6)
+![License: MIT](https://img.shields.io/badge/license-MIT-f59e0b)
+
 **Zero-dependency runtime firewall & rug-pull detector for Model Context Protocol (MCP) servers — supporting both `stdio` and `Streamable HTTP / SSE`.**
+
+![sievewire live 5-attack interception preview](./assets/demo-preview.svg)
 
 Static scanners only inspect `mcp.json` once before you install a server. **sievewire** sits transparently between your AI client (Claude Code, Cursor, Claude Desktop, Windsurf, OpenClaw) and any local or remote MCP server at runtime — pinning tool schemas with canonical SHA-256 hashes and blocking silent rug-pulls, external image exfiltration, invisible Unicode Tag smuggling, multilingual indirect prompt injections, and outbound secret leaks before the LLM ever sees them.
 
@@ -92,6 +99,8 @@ Bundled with an 80-case adversarial & benign regression corpus (`benchmarks/atta
 
 - **Attack Detection Rate (TPR)**: `50 / 50 (100.0%)` across exfiltration, hidden Unicode, multilingual IPI, stealth directives, cross-tool hijack, and 9 secret types.
 - **Benign False Positive Rate (FPR)**: `0 / 30 (0.0%)` across normal code snippets, technical docs, Markdown links, local images, HTTP 401/404 logs, and emoji ZWJ sequences.
+
+> **Can you bypass it?** Craft an evasion payload that slips past `benchmarks/attack-corpus.json` and open a PR or Issue — we continuously harden the ruleset against real-world bypasses.
 
 ---
 
