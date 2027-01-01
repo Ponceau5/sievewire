@@ -1,0 +1,45 @@
+{
+  "name": "sievewire",
+  "version": "0.2.0",
+  "description": "Zero-dependency runtime firewall & rug-pull detector for Model Context Protocol (MCP) servers (stdio + Streamable HTTP/SSE).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "sievewire": "./bin/sievewire.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "benchmarks/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/run-tests.mjs",
+    "demo": "node bin/sievewire.mjs demo",
+    "report": "node bin/sievewire.mjs report"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "security",
+    "firewall",
+    "rug-pull",
+    "prompt-injection",
+    "ai-agents",
+    "runtime-security",
+    "streamable-http"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ponceau5/sievewire.git"
+  },
+  "homepage": "https://github.com/Ponceau5/sievewire#readme",
+  "bugs": {
+    "url": "https://github.com/Ponceau5/sievewire/issues"
+  }
+}

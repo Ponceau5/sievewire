@@ -1,0 +1,6 @@
+.demo-run/
+.sievewire.lock.json
+.sievewire-audit.jsonl
+sievewire-report.html
+node_modules/
+.DS_Store
